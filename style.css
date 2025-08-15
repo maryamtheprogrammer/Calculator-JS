@@ -1,0 +1,78 @@
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f2f5;
+    }
+
+    #calc {
+      background: #fff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    #screen {
+      width: 100%;
+      padding: 15px;
+      font-size: 24px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      margin-bottom: 20px;
+      text-align: right;
+    }
+
+    input[type="button"] {
+      width: 60px;
+      height: 60px;
+      margin: 5px;
+      font-size: 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s;
+      background: #e0e0e0;
+    }
+
+    input[type="button"]:hover {
+      background: #d1d1d1;
+    }
+
+    #clear {
+      background: #ff6b6b;
+      color: white;
+    }
+
+    #clear:hover {
+      background: #ff4c4c;
+    }
+
+    input[name="DoIt"] {
+      background: #4caf50;
+      color: white;
+    }
+
+    input[name="DoIt"]:hover {
+      background: #43a047;
+    }
+
+    input[name="del"]{
+        background: #f3b33d;
+        color: white;
+    }
+
+    input[name="del"]:hover{
+        background: #de9f29;
+    }
+
+    table {
+      margin: auto;
+    }

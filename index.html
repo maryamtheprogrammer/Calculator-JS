@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="calc">
+    <center>
+      <form name="Calc">
+        <table>
+          <tr>
+            <td>
+              <center>
+                <input id="screen" TYPE="text" name="input" size="16">
+              </center>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <input TYPE="button" name="one" value="  1  " onclick="Calc.input.value += '1'">
+              <input TYPE="button" name="two" value="  2  " onclick="Calc.input.value += '2'">
+              <input TYPE="button" name="three" value="  3  " onclick="Calc.input.value += '3'">
+              <input TYPE="button" name="plus" value="  +  " onclick="Calc.input.value += ' + '">
+              <br>
+              <input TYPE="button" name="four" value="  4  " onclick="Calc.input.value += '4'">
+              <input TYPE="button" name="five" value="  5  " onclick="Calc.input.value += '5'">
+              <input TYPE="button" name="six" value="  6  " onclick="Calc.input.value += '6'">
+              <input TYPE="button" name="minus" value="  -  " onclick="Calc.input.value += ' - '">
+              <br>
+              <input TYPE="button" name="seven" value="  7  " onclick="Calc.input.value += '7'">
+              <input TYPE="button" name="eight" value="  8  " onclick="Calc.input.value += '8'">
+              <input TYPE="button" name="nine" value="  9  " onclick="Calc.input.value += '9'">
+              <input TYPE="button" name="times" value="  x  " onclick="Calc.input.value += ' * '">
+              <br>
+              <input id="clear" TYPE="button" name="clear" value="  AC  " onclick="Calc.input.value = '';">
+              <input TYPE="button" name="zero" value="  0  " onclick="Calc.input.value += '0'">
+              <input TYPE="button" name="DoIt" value="  =  " onclick="Calc.input.value = eval(Calc.input.value);">
+              <input TYPE="button" name="div" value="  /  " onclick="Calc.input.value += ' / '">
+              <br>
+            </td>
+            <br>
+            <tr>
+            <td>
+        <input type="button" name="del" value="DEL" onclick="Calc.input.value = Calc.input.value.slice(0, -1);">
+        <input type="button" name="dot" value=" . " onclick="Calc.input.value += '.';">
+            </td>
+            </tr>
+          </tr>
+        </table>
+      </form>
+    </center>
+  </div>
+</body>
+
+</html>
